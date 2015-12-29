@@ -4,4 +4,5 @@
   ansible-galaxy install mbasanta.pip
 
 ### Fluentd
-  ansible-galaxy install telusdigital.fluentd   
+  Broken: ansible-galaxy install telusdigital.fluentd   
+  ansible-galaxy install kawasakitoshiya.td-agent
