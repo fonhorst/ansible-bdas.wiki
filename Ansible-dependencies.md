@@ -9,3 +9,5 @@
 ### Storm
 
 ansible-galaxy install andrewrothstein.storm
+
+ansible-galaxy install kevincoakley.Zookeeper
